@@ -1,0 +1,65 @@
+{
+  "name": "Material Design",
+  "description": "Google's Material Design System",
+  "colors": {
+    "primary": "#6200ee",
+    "secondary": "#03dac6",
+    "accent": "#bb86fc",
+    "background": "#ffffff",
+    "foreground": "#000000",
+    "muted": "#f5f5f5",
+    "mutedForeground": "#757575",
+    "border": "#e0e0e0",
+    "input": "#e0e0e0",
+    "ring": "#6200ee",
+    "destructive": "#b00020",
+    "destructiveForeground": "#ffffff",
+    "success": "#4caf50",
+    "warning": "#ff9800",
+    "info": "#2196f3"
+  },
+  "typography": {
+    "fontFamily": "Roboto, sans-serif",
+    "headingFamily": "Roboto, sans-serif",
+    "sizes": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.125rem"
+    },
+    "weights": {
+      "normal": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "spacing": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "1rem",
+    "lg": "1.5rem",
+    "xl": "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem"
+  },
+  "borderRadius": {
+    "sm": "0.25rem",
+    "md": "0.25rem",
+    "lg": "0.5rem",
+    "xl": "0.5rem",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24)",
+    "md": "0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23)",
+    "lg": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+    "xl": "0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22)",
+    "2xl": "0 19px 38px rgba(0,0,0,0.30), 0 15px 12px rgba(0,0,0,0.22)"
+  }
+}
+

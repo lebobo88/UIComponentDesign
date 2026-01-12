@@ -1,0 +1,66 @@
+{
+  "id": "music-entertainment",
+  "name": "Music Entertainment",
+  "description": "Dynamic music platform theme with deep purples and vibrant pinks. Perfect for music streaming, entertainment apps, and media platforms.",
+  "colors": {
+    "primary": "#9333ea",
+    "secondary": "#ec4899",
+    "accent": "#f59e0b",
+    "background": "#0f172a",
+    "foreground": "#f1f5f9",
+    "muted": "#1e1b4b",
+    "mutedForeground": "#c084fc",
+    "border": "#3b0764",
+    "input": "#1e1b4b",
+    "ring": "#9333ea",
+    "destructive": "#ef4444",
+    "destructiveForeground": "#ffffff",
+    "success": "#10b981",
+    "warning": "#f59e0b",
+    "info": "#3b82f6"
+  },
+  "typography": {
+    "fontFamily": "'Inter', system-ui, sans-serif",
+    "headingFamily": "'Inter', system-ui, sans-serif",
+    "sizes": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem"
+    },
+    "weights": {
+      "normal": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "spacing": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "1rem",
+    "lg": "1.5rem",
+    "xl": "2rem",
+    "2xl": "3rem",
+    "3xl": "4rem"
+  },
+  "borderRadius": {
+    "sm": "0.5rem",
+    "md": "0.75rem",
+    "lg": "1rem",
+    "xl": "1.5rem",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "0 0 10px rgba(147, 51, 234, 0.2)",
+    "md": "0 0 20px rgba(147, 51, 234, 0.3)",
+    "lg": "0 0 30px rgba(147, 51, 234, 0.4)",
+    "xl": "0 0 40px rgba(147, 51, 234, 0.5)",
+    "2xl": "0 0 60px rgba(147, 51, 234, 0.6)"
+  }
+}
+
